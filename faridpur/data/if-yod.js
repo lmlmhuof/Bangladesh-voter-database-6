@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yod"]={"yodon":[1681637]};

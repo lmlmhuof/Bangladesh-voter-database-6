@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mag"]={"magobor":[611547],"magorib":[852535,698514],"magum":[1084304],"magobul":[1165480,386327]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fit"]={"fitok":[485575,400343],"fitu":[879579,125523],"fitar":[1336440]};

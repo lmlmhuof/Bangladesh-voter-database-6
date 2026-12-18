@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dum"]={"dumiya":[13764,1215017],"dumi":[446617,772737,8,99,91,28776],"dumiron":[603101,576196]};

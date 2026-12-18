@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ene"]={"enem":[1240544]};

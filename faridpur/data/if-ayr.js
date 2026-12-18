@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ayr"]={"ayrib":[996632,117580]};

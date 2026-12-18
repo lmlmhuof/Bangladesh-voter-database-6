@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tis"]={"tisa":[41103,303273,58218,1205645],"tisoron":[388528,150957,1033446],"tisoma":[993608],"tisna":[1022553],"tisolima":[1091259],"tisona":[1561020],"tisiron":[1585145,22313]};

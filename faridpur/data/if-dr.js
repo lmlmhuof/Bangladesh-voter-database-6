@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dr"]={"dr":[800605,67770,223256,562987]};

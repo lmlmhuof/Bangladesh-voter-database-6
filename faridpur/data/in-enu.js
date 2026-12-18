@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:enu"]={"enuendar":[110403],"enura":[1256513]};

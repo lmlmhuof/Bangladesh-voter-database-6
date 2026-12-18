@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nto"]={"ntosa":[185950],"ntopi":[1044709]};

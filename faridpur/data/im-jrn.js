@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jrn"]={"jrna":[1255042,415313]};

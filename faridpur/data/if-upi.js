@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:upi"]={"upine":[443649],"upind":[696310],"upiyar":[947900,764],"upinodin":[953314],"upisit":[1630445],"upinodir":[1654634],"upindir":[1681177,16084]};

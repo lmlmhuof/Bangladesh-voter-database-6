@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:feg"]={"fegosbar":[846740],"fegu":[992707,4431,677220,561,1086]};

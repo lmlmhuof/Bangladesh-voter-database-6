@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ast"]={"astom":[192010],"astan":[385518],"astol":[537657],"asta":[1416350]};

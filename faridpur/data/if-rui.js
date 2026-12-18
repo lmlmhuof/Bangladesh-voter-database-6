@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rui"]={"ruisudin":[1127880,4736,7],"ruid":[1362475]};

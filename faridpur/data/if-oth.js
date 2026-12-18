@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oth"]={"othan":[444412,85,142],"othikari":[698000],"othir":[958242],"otharudin":[1692855]};

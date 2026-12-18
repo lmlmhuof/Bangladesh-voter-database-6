@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:alp"]={"alpep":[21036],"alpu":[315058],"alpot":[1558842]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:igu"]={"igul":[449681,340147,442441],"iguli":[597601]};

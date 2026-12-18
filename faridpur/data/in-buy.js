@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:buy"]={"buya":[10901,1159014],"buyiya":[206310]};

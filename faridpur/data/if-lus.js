@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lus"]={"lus":[631306,12193],"lusomiya":[670275]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iuy"]={"iuyal":[1210246,42913],"iuyub":[1239959]};

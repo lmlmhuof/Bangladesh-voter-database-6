@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gri"]={"grit":[454897,268727,486297],"gris":[750403,981540],"grin":[1026506],"griniyara":[1107281],"grih":[1731744]};

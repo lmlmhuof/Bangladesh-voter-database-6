@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ife"]={"ifem":[353487,420,54074,770018],"ifemdi":[659112]};

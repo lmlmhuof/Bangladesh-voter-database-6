@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nab"]={"nababudin":[83277],"nabob":[225852],"nabeli":[262444],"nab":[264344,1359844],"nabayon":[287046,50750],"nabiyal":[397989,606414,15580,48509],"nabalok":[509737],"nabar":[690274],"nabir":[828922],"nabil":[849248],"nabu":[872986],"nabolu":[895188],"naban":[1527647],"nabim":[1619353]};

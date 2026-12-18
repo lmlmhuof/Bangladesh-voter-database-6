@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:res"]={"reson":[14386],"resadul":[349153,944,253],"resomot":[637862],"resam":[695603],"resid":[963431],"resamodi":[1400595]};

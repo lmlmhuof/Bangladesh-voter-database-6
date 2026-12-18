@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tiu"]={"tiuli":[830565,710030],"tiun":[1351765,50,394299]};

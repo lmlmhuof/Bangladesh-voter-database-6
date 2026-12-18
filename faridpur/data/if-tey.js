@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tey"]={"teyobur":[216411],"teyob":[327343,123096,38183,956853,93180],"teyabur":[445115,745924,332327,96],"teyabali":[457117],"teyajodin":[1056628],"teyajudin":[1086185],"teyub":[1542193]};

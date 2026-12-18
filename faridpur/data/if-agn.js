@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:agn"]={"agnisbor":[1335711,6667]};

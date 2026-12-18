@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lid"]={"lidiya":[276706,105263],"lidar":[1091630]};

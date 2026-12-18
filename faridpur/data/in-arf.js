@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:arf"]={"arfim":[454509],"arfuja":[1411667]};

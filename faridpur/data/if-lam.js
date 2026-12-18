@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lam"]={"lamiudin":[45898,310],"lamilodin":[46067,124652],"lamim":[91419,1416330],"lama":[362893],"lam":[406344],"lamomiya":[519762],"lamu":[799394,2],"lamosidik":[1356837]};

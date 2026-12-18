@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gra"]={"gramanik":[140755],"granes":[1078243]};

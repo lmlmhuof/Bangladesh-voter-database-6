@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:juy"]={"juyena":[46629,737499],"juyela":[374127,1134236],"juyotun":[385870],"juyesamos":[391145],"juyeli":[392378,13437,75114,437311,278179,574,90,237,37231,312951,264],"juyel":[397471,173629],"juyeka":[444071],"juyariya":[773359],"juyadar":[838611],"juyarodar":[1250307],"juyonab":[1454620]};

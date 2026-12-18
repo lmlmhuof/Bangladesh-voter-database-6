@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mnd"]={"mndor":[1528105]};

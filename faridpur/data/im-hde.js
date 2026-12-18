@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hde"]={"hde":[347149,761579]};

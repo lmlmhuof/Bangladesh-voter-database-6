@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fid"]={"fidusi":[5000],"fidosi":[588267,582509]};

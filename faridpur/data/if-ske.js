@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ske"]={"sken":[539091,192867,76337,602411],"skenodar":[543450,626161,217410],"skel":[1179517],"skendehar":[1441431],"skendar":[1461674]};

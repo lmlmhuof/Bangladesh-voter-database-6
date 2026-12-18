@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dhe"]={"dhejodin":[292237],"dhenu":[497995,180689],"dhelaula":[726874],"dheno":[754096],"dheyanudan":[1550116],"dhengur":[1714862]};

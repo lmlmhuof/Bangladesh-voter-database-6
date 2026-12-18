@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rsi"]={"rsikodar":[15246,1654003]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:git"]={"gitikar":[148958],"gita":[885176,611980],"gitis":[885542]};

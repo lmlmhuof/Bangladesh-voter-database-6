@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usr"]={"usral":[1480658]};
