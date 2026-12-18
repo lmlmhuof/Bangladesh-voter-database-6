@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fin"]={"finas":[121298],"finosiya":[946222]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sie"]={"siekor":[217301],"sie":[842886,908593]};

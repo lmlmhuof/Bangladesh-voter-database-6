@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sy"]={"sy":[217131,248765,874314]};

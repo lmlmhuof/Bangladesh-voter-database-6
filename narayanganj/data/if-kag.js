@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kag"]={"kagoji":[141807,175683,2249,7343,32792,41786,1323149],"kagon":[216362],"kagoj":[254673],"kagend":[304673],"kagira":[330476],"kagendr":[749993],"kagur":[1392812],"kagondr":[1843966]};

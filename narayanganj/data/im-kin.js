@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kin"]={"kina":[6107],"kinti":[74017],"kini":[80220,863468,63005,794904],"kingsori":[220273],"kinufar":[317210],"kingkori":[352384,45,4127,1025566],"kingkor":[356231]};

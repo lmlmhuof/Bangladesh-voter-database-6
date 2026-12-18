@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pek"]={"pekoramudin":[1053030],"pekin":[1225637]};

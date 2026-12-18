@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:btp"]={"btpari":[380339]};

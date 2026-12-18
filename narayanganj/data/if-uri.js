@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uri"]={"urind":[1242514,820],"uritotrip":[1418918]};

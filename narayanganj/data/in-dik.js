@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dik"]={"dikup":[17430],"dik":[102530,319015,201830]};

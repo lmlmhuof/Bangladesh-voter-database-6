@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pum"]={"pumita":[845443,194098,550385]};

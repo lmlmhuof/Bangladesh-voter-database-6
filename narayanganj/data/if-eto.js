@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eto"]={"etoyari":[102140],"etoyar":[821144,2,325]};

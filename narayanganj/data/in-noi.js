@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:noi"]={"noimul":[217212],"noimudin":[948572]};

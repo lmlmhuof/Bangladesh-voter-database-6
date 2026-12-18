@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lef"]={"lefatun":[1332776,259347],"lefaj":[1755559]};

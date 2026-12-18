@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fuy"]={"fuyodudin":[49276],"fuyat":[76965],"fuyaj":[156995,1580798],"fuyon":[1251236],"fuyad":[1445633,245650,59035,1040]};

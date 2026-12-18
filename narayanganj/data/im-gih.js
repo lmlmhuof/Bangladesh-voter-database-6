@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gih"]={"gihodasi":[1395080,7947]};

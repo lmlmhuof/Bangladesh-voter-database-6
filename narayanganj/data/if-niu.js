@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:niu"]={"niugi":[582700,66,198,196,10,327,46],"niuton":[1230307]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:keo"]={"keosodin":[786409],"keoyal":[1798587]};

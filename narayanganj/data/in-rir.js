@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rir"]={"riritu":[17],"rirtik":[966102,693433]};

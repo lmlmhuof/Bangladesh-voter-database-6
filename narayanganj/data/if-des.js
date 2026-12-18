@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:des"]={"deser":[50978,2,113830,67114,1587875],"desar":[83214,600618,979466],"destor":[195948],"desomukj":[355748],"desomuk":[356059,55558,3],"des":[673980],"desir":[950418],"desoyara":[1642680],"desuyara":[1643221]};

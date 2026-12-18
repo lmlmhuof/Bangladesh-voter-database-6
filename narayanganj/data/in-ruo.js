@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ruo"]={"ruohida":[595704],"ruoson":[748451,704018]};

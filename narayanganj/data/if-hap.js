@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hap"]={"hapej":[34279],"hap":[250002],"hapid":[354727],"hapij":[568792,413789,78531],"hapijudin":[600784],"hapul":[1649662]};

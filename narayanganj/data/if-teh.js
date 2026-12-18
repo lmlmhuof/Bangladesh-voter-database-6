@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:teh"]={"tehar":[304834],"teher":[324063,407570,86524,5503]};

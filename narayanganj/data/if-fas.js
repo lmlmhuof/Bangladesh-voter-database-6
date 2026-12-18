@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fas"]={"fasel":[851],"fasul":[239575,1339003,2,512,1403],"fasihu":[307354],"fasiyar":[369645],"fasudin":[656765],"fased":[737573,199,1131,61,4],"fasu":[771089,971465,35],"fasiul":[776132,1222],"faser":[860783],"fasbonath":[999338],"fas":[1584031]};

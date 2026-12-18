@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:utp"]={"utpola":[248442,108867,852833],"utpol":[1253958,142095]};

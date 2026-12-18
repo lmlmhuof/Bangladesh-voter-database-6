@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iji"]={"ijibor":[185495],"ijimodir":[1792163]};

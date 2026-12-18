@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:get"]={"geta":[469866],"getu":[544180],"getorah":[1100343],"gethorang":[1422388]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:stm"]={"stmeher":[468860,750332,4,113862],"stmohon":[621482]};

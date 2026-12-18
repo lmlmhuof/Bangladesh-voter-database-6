@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nem"]={"nemuti":[99707,1398901],"nemota":[112563],"nemola":[603597],"nemuja":[1363514],"nemoji":[1500218],"nemu":[1795491]};

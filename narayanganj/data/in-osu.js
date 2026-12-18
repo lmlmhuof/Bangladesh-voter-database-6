@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:osu"]={"osutos":[353826],"osumodin":[566717,164325,631756],"osufa":[655029],"osum":[713599,134710],"osumudin":[1401168],"osur":[1433913,21046],"osurudin":[1445386]};

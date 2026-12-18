@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:let"]={"let":[188047,43461,764780],"letu":[288543,289632],"lethokon":[1041785],"leta":[1629506]};
