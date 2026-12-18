@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ego"]={"egom":[77480,3264,396844,81196,152541,96327],"egoraj":[321048]};

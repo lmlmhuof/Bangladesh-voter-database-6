@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:god"]={"godas":[459020],"godoni":[514467],"godasi":[637206],"godi":[840125,26,6],"godhuli":[985012]};

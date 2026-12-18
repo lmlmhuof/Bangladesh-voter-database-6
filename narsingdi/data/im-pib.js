@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pib"]={"piba":[145450,766476],"pibaroma":[829828]};

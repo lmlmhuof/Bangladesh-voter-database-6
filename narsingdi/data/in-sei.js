@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sei"]={"seima":[465025]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nal"]={"nalu":[622106],"nali":[863356]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oye"]={"oyedali":[45541],"oyesur":[147044],"oyej":[250861],"oyes":[555186,326314,3797,18088],"oyebin":[636131],"oyesokoroni":[824230]};

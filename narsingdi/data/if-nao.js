@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nao"]={"naoyab":[84382,207184,66221],"naoyaj":[123088]};

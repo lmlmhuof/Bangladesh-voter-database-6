@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rir"]={"rirendr":[69134,673824,49345,167659],"rironjon":[627783]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:auo"]={"auoyal":[286137,281878,313632,56,98]};

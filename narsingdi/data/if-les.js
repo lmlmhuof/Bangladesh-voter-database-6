@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:les"]={"lesu":[22980,43503,94851,3039,335506,60106,11,68317,37172,10365,218525,50080],"lesomudin":[33142],"lesubor":[61013],"lesubur":[72779,4,111],"lesosa":[93866],"lesur":[173058,4],"lesurodin":[664756],"lesa":[676470],"lesurudin":[754478]};

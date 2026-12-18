@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ena"]={"enayet":[10480],"ena":[156611],"enam":[250284],"enamul":[868698]};

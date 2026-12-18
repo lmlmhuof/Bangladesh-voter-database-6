@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rmi"]={"rmijan":[19750,6]};

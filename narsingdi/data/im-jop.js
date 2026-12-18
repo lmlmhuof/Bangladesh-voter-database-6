@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jop"]={"jopura":[550246,226531,93403,84275],"jopa":[757868]};

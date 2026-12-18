@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nep"]={"nepali":[181295,70729,45826,16,568863,4,111858]};

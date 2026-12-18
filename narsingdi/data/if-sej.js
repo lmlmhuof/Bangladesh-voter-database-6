@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sej"]={"sejoyal":[860899,112457,1]};

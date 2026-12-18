@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dak"]={"daktar":[11555,9107,181042,278020,49510,163740,89600,142578,48707],"dakel":[208748],"dakotun":[294374],"dakil":[437506,159886],"daktari":[467999],"daktori":[840138],"daktu":[875408],"daktarunesa":[876963]};

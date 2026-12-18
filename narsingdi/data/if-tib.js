@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tib"]={"tibot":[3616,58993,221],"tibulah":[15045],"tibali":[143866,419609],"tibatulah":[361498],"tib":[740031],"tibudin":[825400]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oko"]={"okol":[861,11037,4293,7768],"okolima":[398411],"okolodin":[685720,12033]};

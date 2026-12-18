@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:osr"]={"osrob":[324439],"osrot":[823211,74216,20575]};

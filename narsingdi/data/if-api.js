@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:api"]={"apil":[226538,59,640110,27687,13522,85922]};

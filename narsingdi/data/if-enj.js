@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:enj"]={"enjat":[49846,583644],"enjot":[252609,4703,6],"enjajur":[760791]};

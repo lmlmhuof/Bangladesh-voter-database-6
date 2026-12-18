@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kim"]={"kimohon":[1456],"kimor":[35197,45881],"kim":[287100,7516,36645,185229,45185,165,218582,28711],"kimehotesamul":[561694],"kimikobal":[656549],"kimaulah":[818613]};

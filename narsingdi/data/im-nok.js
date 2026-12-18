@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nok"]={"nokoti":[32044],"nokiya":[75472],"nokeya":[81567],"noki":[182858,4],"nokoter":[270040],"nokija":[280779],"nokul":[457623,284,232383],"nokotuba":[597510],"nokib":[688065],"noktoja":[706277],"nokund":[755357],"nokira":[768006],"noku":[794564],"noksi":[862750]};

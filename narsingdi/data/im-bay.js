@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bay"]={"bayola":[642201,188,153822,117,9,12796],"bayera":[683043],"bay":[733064,16609],"bayirun":[811915],"bayonesa":[906086],"bayogupti":[965001]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sui"]={"suiya":[10404,6,26],"suika":[807194],"suij":[814061],"suipar":[861965],"suina":[956584],"suimudin":[956752]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:isp"]={"ispak":[486074],"ispa":[609637,132043],"ispita":[723306]};

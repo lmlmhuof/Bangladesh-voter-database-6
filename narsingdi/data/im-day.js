@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:day"]={"dayomondr":[37005],"dayorun":[270994],"dayomon":[314425],"daya":[724976],"dayeda":[972590]};

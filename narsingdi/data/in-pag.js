@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pag"]={"pagol":[103946,136420],"pagola":[137258,20139,678282]};

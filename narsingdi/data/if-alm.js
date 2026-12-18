@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:alm"]={"almamud":[43421],"almamun":[201032,89522],"almadani":[779929],"alm":[821360]};

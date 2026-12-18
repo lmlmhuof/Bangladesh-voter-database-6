@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:elu"]={"elu":[215622,1999,448224,142874,180896],"elufa":[378481]};

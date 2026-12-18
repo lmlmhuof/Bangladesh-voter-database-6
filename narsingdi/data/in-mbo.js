@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mbo"]={"mbopon":[235407,34894,244510,39122,402646],"mbornali":[266495],"mborna":[795329],"mbopna":[860640,84677]};

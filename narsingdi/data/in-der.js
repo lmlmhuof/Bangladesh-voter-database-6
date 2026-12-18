@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:der"]={"derar":[60276],"deroyar":[258650,55777,453318]};

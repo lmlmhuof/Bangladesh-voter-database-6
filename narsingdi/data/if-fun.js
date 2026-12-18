@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fun"]={"fund":[70601],"fundor":[459826],"funjomohon":[796404]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hae"]={"haeya":[49605,798954]};

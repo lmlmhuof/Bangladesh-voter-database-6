@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tas"]={"tasir":[59633,383851,546850],"tasolim":[228523,195,150582,281875,220602],"tasor":[241125],"tasobir":[367583,126,179],"tasubali":[421557],"tasokar":[707276],"tasem":[757749],"taser":[779134,26794,185709],"tasekor":[812558],"tasadok":[921818],"tasedul":[932018]};

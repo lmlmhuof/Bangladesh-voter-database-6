@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dok"]={"dokanti":[107879,2,26],"doka":[201425,2,38699,98500,157251,234251,2763,166956],"doksa":[629471],"dokedar":[637178],"doksina":[757917],"doktar":[837493]};

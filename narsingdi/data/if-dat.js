@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dat"]={"datakorn":[275081,2,64],"data":[275168],"dat":[457485]};
